@@ -102,6 +102,23 @@ h2 {
   font-weight: 700;
 }
 
+.research-list .research-part {
+  display: block;
+}
+
+.research-list .research-part + .research-part {
+  margin-top: 4px;
+}
+
+.research-list .author-link {
+  color: inherit;
+}
+
+.research-list .author-link:hover,
+.research-list .author-link:focus-visible {
+  text-decoration: underline;
+}
+
 .research-note {
   display: block;
   margin-top: 8px;
